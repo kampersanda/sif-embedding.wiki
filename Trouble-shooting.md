@@ -7,7 +7,7 @@ I (@kampersanda) provide tips on how to resolve errors I faced in my environment
 ```shell
 $ cargo build
 ...
-error: failed to run custom build command for `openssl-sys vX.Y.Z`
+error: failed to run custom build command for `openssl-sys v0.9.87`
 ```
 
 However, OpenSSL is installed.
