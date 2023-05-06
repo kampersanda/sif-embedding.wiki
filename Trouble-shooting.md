@@ -1,8 +1,8 @@
 I (@kampersanda) provide tips on how to resolve errors I faced in my environment (WSL2+Ubuntu22.04 that installs `build-essential` at least).
 
-### Compile error from ndarray-linalg
+# Compile error from ndarray-linalg
 
-#### openssl-sys
+## openssl-sys
 
 ```shell
 $ cargo build
@@ -34,7 +34,7 @@ $ export OPENSSL_INCLUDE_DIR=/usr/include/openssl
 
 Solve it!
 
-#### openblas-src
+## openblas-src
 
 ```shell
 $ cargo build
