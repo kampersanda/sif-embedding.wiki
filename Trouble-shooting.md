@@ -2,6 +2,8 @@ I (@kampersanda) provide tips on how to resolve errors I faced in my environment
 
 # Compile error from ndarray-linalg
 
+On errors when `--features = openblas`.
+
 ## openssl-sys
 
 ```shell
