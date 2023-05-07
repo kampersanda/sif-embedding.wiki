@@ -1,6 +1,6 @@
 I (@kampersanda) provide tips on how to resolve errors I faced in my environment (WSL2+Ubuntu22.04 that installs `build-essential` at least).
 
-# Compile error from ndarray-linalg
+# Compile errors from ndarray-linalg
 
 On errors when `--features = openblas`.
 
