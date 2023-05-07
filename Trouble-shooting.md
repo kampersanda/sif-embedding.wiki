@@ -44,7 +44,7 @@ $ cargo build
 error: failed to run custom build command for `openblas-src v0.10.8`
 ```
 
-Maybe, Fortran is not installed.
+In my case, Fortran is not installed.
 
 ```shell
 $ sudo apt install gfortran
