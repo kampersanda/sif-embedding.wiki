@@ -1,4 +1,4 @@
-Tips on how to resolve errors @kampersanda faced in my environment (WSL2+Ubuntu22.04 that installs `build-essential` at least).
+Tips on how to resolve errors @kampersanda faced in his environment (WSL2+Ubuntu22.04 that installs `build-essential` at least).
 
 # Compile errors from ndarray-linalg
 
